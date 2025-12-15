@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Komiks GIF — Amelia Schwarz i Karolina Gołąb</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Rubik:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--accent: #bd446b;
+--accent2: #e687a7;
+}
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+background: linear-gradient(to right, #FFEEEE 0%, #FFFFFF 50%, #FFEEEE  100%);
+font-family: "Rubik", sans-serif;
+color: black;
+text-align: center;
+padding-bottom: 60px;
+}
+
+h1 {
+font-family: 'Limelight', cursive;
+font-size: clamp(40px, 10vw, 80px);
+color: #ffa3bc;
+text-shadow: 4px 4px 0 #000, 6px 6px 0 var(--accent2);
+margin-top: 30px;
+}
+
+.subtitle {
+margin-top: -30px;
+font-size: 1.3em;
+}
+
+.subtitle.secondary {
+margin-top: -10px;
+font-size: 1.1em;
+}
+
+
+.webtoon-wrapper {
+width: 100%;
+max-width: 750px; /* szerokość jak na Webtoon */
+margin: 40px auto;
+padding: 0 10px;
+}
+
+.webtoon-wrapper img {
+width: 100%;
+height: auto;
+display: block;
+margin: 20px 0;
+border-radius: 10px;
+box-shadow: 0 0 12px rgba(255,255,255,0.15);
+}
+
+@media (max-width: 600px) {
+.webtoon-wrapper {
+max-width: 100%;
+padding: 0 5px;
+  }
+
+h1 { font-size: clamp(34px, 12vw, 60px); }
+.subtitle { font-size: 1.1em; }
+.subtitle.secondary { font-size: 1em; }
+}
+</style>
+</head>
+<body>
+
+<h1>Komiks GIF</h1>
+<p class="subtitle">Amelia Schwarz i Karolina Gołąb</p>
+<p class="subtitle secondary">Sztuki Wizualne 2 rok</p>
+
+<!-- WEBTOON / MANHWA STYLE SECTION -->
+<div class="webtoon-wrapper">
+<img src="Okladka.gif" alt="0">
+<img src="gif1.jpeg" alt="1">
+<img src="gif2.gif" alt="2">
+<img src="gif3.gif" alt="3">
+<img src="gif4.jpg" alt="4">
+<img src="gif5.jpg" alt="5">
+<img src="gif6.jpg" alt="6">
+
+</div>
+
+<footer>Projekt 2025 — Laboratorium Rozszerzonej Rzeczywistości</footer>
+
+</body>
+</html>
